@@ -6,7 +6,6 @@ _______________________________________________________________________________
 ### 🤖 Systems Programming | AI
 - **Modern Systems:** Rust
 - **Foundational Systems:** C
-- **Infrastructure Tooling:** Go
 - **Artificial Intelligence:** Python (Package Manager: uv), Langchain
 _______________________________________________________________________________
 
